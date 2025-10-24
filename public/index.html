@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Node.js Chat</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f7f7f7; }
+    #chat { width: 500px; margin: 40px auto; background: white; border-radius: 10px; padding: 10px; box-shadow: 0 0 8px rgba(0,0,0,0.1); }
+    #messages { height: 300px; overflow-y: auto; border: 1px solid #ddd; padding: 8px; margin-bottom: 10px; }
+    #users { margin-bottom: 10px; font-size: 0.9em; color: gray; }
+    .msg { margin: 5px 0; }
+    .system { color: #999; font-style: italic; }
+    input, button { padding: 8px; font-size: 1em; }
+    input { width: 75%; }
+  </style>
+</head>
+<body>
+  <div id="chat">
+    <h2>💬 Веб-чат на WebSocket</h2>
+    <div id="users">Пользователи: —</div>
+    <div id="messages"></div>
+    <input id="msg" placeholder="Введите сообщение..." />
+    <button id="send">Отправить</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
